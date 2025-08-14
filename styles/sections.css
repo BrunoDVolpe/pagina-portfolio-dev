@@ -21,7 +21,6 @@
     border-radius: 12px;
 
     & > img {
-      object-fit: cover;
       border-radius: 8px;
       margin-bottom: 20px;
     }
