@@ -1,0 +1,39 @@
+.section-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 56px;
+}
+
+#projects {
+  padding-block: 72px 144px;
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .project-card {
+    width: 330px;
+    background-color: var(--gray-400);
+    padding: 12px;
+    border-radius: 12px;
+
+    & > img {
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    & > h3 {
+      font: var(--title-sm);
+      color: var(--gray-100);
+    }
+
+    & > p {
+      font: var(--text-sm);
+      margin-top: 8px;
+    }
+  }
+}
