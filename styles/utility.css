@@ -28,6 +28,10 @@
   color: var(--red);
 }
 
+.txt-purple {
+  color: var(--purple);
+}
+
 .txt-gray-100 {
   color: var(--gray-100);
 }

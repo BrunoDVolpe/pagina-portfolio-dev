@@ -1,7 +1,7 @@
 header.container {
   background-image: url("/assets/images/Background_Intro.png");
   background-repeat: no-repeat;
-  background-size: 100%;
+  background-size: cover;
   padding: 120px 163px 183px;
   position: relative;
 
